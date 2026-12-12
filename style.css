@@ -1,0 +1,6 @@
+body{font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+input[type=text], input[type=password]{
+    background-color: bisque;
+    padding: 5px;
+    margin-bottom: 5px;
+}
