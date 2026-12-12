@@ -1,4 +1,4 @@
-async function login(usuario, clave) {
-    
+async function login() {
+    alert('Benvenido');
     return true;
 }
